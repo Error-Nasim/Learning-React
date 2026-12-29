@@ -1,0 +1,27 @@
+# Local reference notes (not uploaded to GitHub)
+react_habib.md
+react_tutorial.md
+
+# Dependencies & build outputs (for future React/Vite projects)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
